@@ -1,1 +1,6 @@
-Maxine's tech journal for system fundamentals (sys-140)
+# Maxine's tech journal 
+## Course Journal 
+* [[SYS-140]]
+
+***
+# Topics
